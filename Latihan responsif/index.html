@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <!-- Slide 9: meta viewport -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flexbox, Grid, dan Responsive</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section>
+    <h1>Flexbox, Grid, dan Responsive Web</h1>
+    <h2>Slide 2: Box Model</h2>
+    <div class="kotak">Ini kotak dengan padding, border, dan margin.</div>
+  </section>
+
+  <section>
+    <h2>Slide 3: Container Flex</h2>
+    <div class="container">
+      <div class="warna">1</div><div class="warna">2</div><div class="warna">3</div>
+    </div>
+    <div class="hero"><div class="warna">Tepat di tengah</div></div>
+  </section>
+
+  <section>
+    <h2>Slide 4: Item Flex</h2>
+    <div class="baris">
+      <div class="item warna">A</div>
+      <div class="item warna">B</div>
+      <div class="item warna awal">C (tampil pertama)</div>
+    </div>
+    <div class="baris">
+      <div class="sidebar warna">Sidebar 250px</div>
+      <div class="konten warna">
+        <div class="judul">Judul yang sangat panjang sekali akan dipotong dengan titik-titik jika ruangnya tidak cukup untuk menampilkannya</div>
+      </div>
+    </div>
+    <div class="baris" style="height: 100px; align-items: flex-start;">
+      <div class="warna khusus">Di bawah</div>
+      <div class="warna logout">Logout</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Slide 5: Navbar dan Kartu</h2>
+    <nav class="navbar">
+      <strong>TokoKita</strong>
+      <ul class="menu"><li>Beranda</li><li>Produk</li><li>Kontak</li></ul>
+    </nav>
+    <div class="cards">
+      <div class="card"><h3>Basic</h3><p>Untuk pemula.</p><button>Pilih</button></div>
+      <div class="card"><h3>Pro</h3><p>Fitur lebih lengkap untuk usaha yang sedang berkembang.</p><button>Pilih</button></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Slide 6: Grid</h2>
+    <div class="grid">
+      <div class="header warna">Header</div>
+      <div class="besar warna">Besar</div>
+      <div class="warna">1</div>
+      <div class="warna">2</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Slide 7: Grid Area dan Galeri</h2>
+    <div class="layout">
+      <header class="warna">Header</header>
+      <aside class="warna">Sidebar</aside>
+      <main class="warna">Main</main>
+      <footer class="warna">Footer</footer>
+    </div>
+    <div class="galeri">
+      <div class="warna">Foto 1</div><div class="warna">Foto 2</div><div class="warna">Foto 3</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Slide 9: Media Query</h2>
+    <div class="produk">
+      <div class="warna">Produk 1</div><div class="warna">Produk 2</div>
+      <div class="warna">Produk 3</div><div class="warna">Produk 4</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Slide 10: Container Query</h2>
+    <div class="wadah pembungkus">
+      <div class="profil">
+        <div class="warna">Foto</div>
+        <p>Nama dan bio singkat.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="penutup">
+    <h2>Terima Kasih</h2>
+    <p>Kalau Flexbox punya justify-content: center untuk menaruh sesuatu di tengah,
+       saya cukup punya kalian untuk membuat hari ini terasa berkesan.</p>
+  </div>
+
+</body>
+</html>

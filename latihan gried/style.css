@@ -1,0 +1,119 @@
+/* ===== Dasar halaman ===== */
+body { font-family: Arial, sans-serif; margin: 20px; }
+section { margin-bottom: 40px; border-bottom: 1px solid #ccc; padding-bottom: 20px; }
+
+/* ===== Slide 4-5: Selektor ===== */
+p { color: black; }
+.kartu-selektor { padding: 16px; background-color: #eee; }
+#judul { color: blue; }
+* { box-sizing: border-box; }
+h1, h2 { margin: 0 0 12px 0; }
+nav { background-color: navy; padding: 10px; }
+nav a { color: white; margin-right: 16px; }
+a:hover { color: orange; }
+section nav a{ text-decoration: none; }
+
+/* ===== Slide 6-7: Box Model ===== */
+.kotak {
+  box-sizing: content-box;
+  width: 200px;
+  padding: 20px;
+  border: 5px solid;
+  margin: 10px;
+  background-color: lightgreen;
+}
+.border-box { box-sizing: border-box !important; }
+
+/* ===== Slide 8-9: Margin ===== */
+.m1, .m2, .m3, .tengah { background-color: #fde68a; }
+.m1 { margin: 10px; }
+.m2 { margin: 10px 20px; }
+.m3 { margin: 5px 10px 15px 20px; }
+.tengah { width: 300px; margin: 0 auto; }
+
+/* ===== Slide 10-11: Padding ===== */
+.p1, .p2, .p3 { background-color: #bbf7d0; margin-bottom: 8px; }
+.p1 { padding: 16px; }
+.p2 { padding: 8px 16px; }
+.p3 { padding-left: 24px; }
+.tombol {
+  padding: 10px 20px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+}
+
+/* ===== Slide 12-13: Border ===== */
+.b-solid, .b-dashed, .b-dotted, .b-double, .b-radius {
+  padding: 8px;
+  margin-bottom: 8px;
+}
+.b-solid  { border: 2px solid black; }
+.b-dashed { border-bottom: 3px dashed red; }
+.b-dotted { border: 3px dotted green; }
+.b-double { border: 5px double blue; }
+.b-radius { border: 2px solid black; border-radius: 8px; }
+.lingkaran {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: tomato;
+}
+
+/* ===== Slide 14-15: Warna ===== */
+.w-nama { color: red; }
+.w-hex  { color: #ff0000; }
+.w-rgb  { color: rgb(255, 0, 0); }
+.w-hsl  { color: hsl(0, 100%, 50%); }
+.w-transparan { background-color: rgb(0 0 0 / 50%); color: white; padding: 10px; }
+.w-opacity { opacity: 0.8; background-color: navy; color: white; padding: 10px; }
+
+/* ===== Slide 16-17: Font ===== */
+.teks {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.5;
+  text-align: left;
+}
+.miring-tebal { font-style: italic; font-weight: 700; text-align: center; }
+
+/* ===== Slide 18-19: Background ===== */
+.hero {
+  height: 200px;
+  color: white;
+  padding: 20px;
+  background-color: #0f2a4a;
+  background-image: url("foto.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+/* ===== Slide 20: Latihan Selektor ===== */
+#header { background-color: #e0e7ff; padding: 10px; }
+.menu { color: purple; }
+
+/* ===== Slide 21: Latihan Box Model ===== */
+.latihan-box {
+  box-sizing: content-box;
+  width: 300px;
+  padding: 15px;
+  border: 5px solid;
+  margin: 20px;
+}
+
+/* ===== Slide 22: Latihan Praktik ===== */
+.kartu {
+  width: 250px;
+  padding: 20px;
+  border: 1px solid gray;
+  border-radius: 10px;
+  background-color: lightblue;
+  font-family: Arial, sans-serif;
+  margin: 0 auto;
+}
+
+/* ===== Slide 23: Penutup ===== */
+footer { text-align: center; }

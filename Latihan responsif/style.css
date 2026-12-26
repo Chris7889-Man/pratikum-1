@@ -1,0 +1,68 @@
+/* Slide 2: box model */
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; }
+.kotak { width: 300px; padding: 20px; border: 2px solid #888; margin: 16px; }
+
+/* Gaya bantu agar kotak terlihat */
+section { padding: 16px; border-bottom: 1px solid #ddd; }
+.warna { background: #2563eb; color: #fff; padding: 16px; border-radius: 8px; }
+
+/* Slide 3: properti container */
+.container { display: flex; flex-direction: row; flex-wrap: wrap;
+             justify-content: space-between; align-items: center; gap: 16px; }
+.hero { display: flex; justify-content: center; align-items: center; min-height: 200px; }
+
+/* Slide 4: properti item */
+.baris { display: flex; gap: 12px; margin-bottom: 12px; }
+.item    { flex: 1; }
+.sidebar { flex: 0 0 250px; }
+.khusus  { align-self: flex-end; }
+.awal    { order: -1; }
+.logout  { margin-left: auto; }
+.konten  { flex: 1; min-width: 0; }
+.judul   { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* Slide 5: navbar dan kartu */
+.navbar { display: flex; flex-wrap: wrap; justify-content: space-between;
+          align-items: center; padding: 16px 24px; background: #111827; color: #fff; }
+.menu { display: flex; gap: 20px; list-style: none; }
+.cards { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px; }
+.card { flex: 1 1 250px; display: flex; flex-direction: column;
+        border: 1px solid #ddd; border-radius: 12px; padding: 16px; }
+.card button { margin-top: auto; }
+
+/* Slide 6: grid */
+.grid { display: grid; grid-template-columns: repeat(3, 1fr);
+        grid-auto-rows: minmax(120px, auto); gap: 12px; }
+.header { grid-column: 1 / -1; }
+.besar  { grid-column: span 2; grid-row: span 2; }
+
+/* Slide 7: area dan kolom otomatis */
+.layout { display: grid; grid-template-columns: 240px 1fr; gap: 8px;
+          grid-template-areas: "header header" "sidebar main" "footer footer"; }
+header { grid-area: header; }
+aside  { grid-area: sidebar; }
+main   { grid-area: main; }
+footer { grid-area: footer; }
+.galeri { display: grid; gap: 8px; margin-top: 16px;
+          grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); }
+@media (max-width: 599px) {
+  .layout { grid-template-columns: 1fr;
+            grid-template-areas: "header" "main" "sidebar" "footer"; }
+}
+
+/* Slide 9: media query (mobile-first) */
+.produk { display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 600px)  { .produk { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .produk { grid-template-columns: repeat(4, 1fr); } }
+
+/* Slide 10: gambar, ukuran fluid, container query */
+img { max-width: 100%; height: auto; }
+h1 { font-size: clamp(1.75rem, 1rem + 3vw, 3rem); }
+.wadah { width: min(100% - 2rem, 1100px); margin-inline: auto; }
+.pembungkus { container-type: inline-size; }
+.profil { display: flex; flex-direction: column; gap: 12px; }
+@container (min-width: 400px) { .profil { flex-direction: row; } }
+
+/* Slide 12: penutup */
+.penutup { text-align: center; padding: 32px 16px; }
